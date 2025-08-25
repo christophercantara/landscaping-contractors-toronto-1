@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Green Side Up Contracting - Award-winning deck and landscape construction in Toronto and York Region">
+    <title>Green Side Up Contracting | Toronto Landscaping & Deck Contractors</title>
+    <style>
+        :root {
+            --primary: #353692;  /* Dark blue */
+            --secondary: #298844; /* Green */
+            --accent: #ffffff;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--primary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--secondary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--secondary);
+        }
+        .hero {
+            background: linear-gradient(rgba(53,54,146,0.8), rgba(53,54,146,0.8)), url('https://greensideupcontracting.com/wp-content/uploads/2024/12/hide-pool-equipment-behind-panel.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #237a38;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(41,136,68,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--primary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--secondary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Green Side <span>Up</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Award-Winning Landscape & Deck Construction</h2>
+            <p>Serving Toronto and York Region with exceptional craftsmanship for 25 years</p>
+            <a href="tel:9053927123" class="btn">Get a Free Estimate</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Landscaping Contractors Toronto – Transforming Outdoor Spaces with Expertise</h1>
+
+    <p>
+      Outdoor spaces are more than just an extension of a property—they are a reflection of lifestyle, personality, and functionality. Whether it’s a residential garden, a commercial lawn, or an urban courtyard, professional landscaping can completely transform the look and feel of an environment. Hiring expert <a href="https://greensideupcontracting.com/landscaping-contractors-toronto/">landscaping contractors toronto</a> ensures that homeowners and businesses receive top-quality design, maintenance, and construction services tailored to their unique needs. In a city as vibrant as Toronto, where aesthetics meet practicality, skilled contractors help property owners achieve outdoor spaces that are both beautiful and functional year-round.
+    </p>
+        <img src="https://greensideupcontracting.com/wp-content/uploads/2024/12/hide-pool-equipment-behind-panel.jpg" alt="Landscaping project" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+             </div>
+<h2>The Importance of Professional Landscaping</h2>
+    <p>
+      Landscaping is more than planting flowers or laying down grass; it is the art and science of creating balanced, sustainable, and visually appealing outdoor environments. For homeowners, well-designed landscapes increase property value and create spaces for relaxation and recreation. For businesses, attractive outdoor areas enhance curb appeal, leaving a lasting impression on clients and visitors. In addition, landscaping also addresses practical concerns, such as proper drainage, erosion control, and seasonal plant care. Professional contractors combine technical knowledge with artistic vision to deliver long-lasting results that elevate any property.
+    </p>
+
+    <h2>Customized Landscaping Solutions</h2>
+    <p>
+      Every property comes with its unique characteristics, which is why personalized landscaping solutions are crucial. Contractors in Toronto offer tailored designs based on property size, terrain, client preferences, and intended use of the space. For example, some homeowners prefer modern, minimalist gardens with clean lines and low-maintenance plants, while others may want lush, colorful flower beds that change with the seasons. Commercial clients often prioritize functionality, such as outdoor seating areas, walkways, and sustainable greenery that aligns with corporate branding. Customization ensures that each project reflects the client’s vision while remaining practical and sustainable.
+    </p>
+
+    <h2>Landscaping Design and Planning</h2>
+    <p>
+      The foundation of any successful landscaping project lies in meticulous planning and design. Contractors begin by assessing the property’s layout, soil conditions, sunlight exposure, and drainage systems. Based on this analysis, they create a detailed plan that outlines plant placement, hardscape features, and irrigation systems. Modern landscaping also incorporates innovative design trends, such as eco-friendly gardens, water features, and smart lighting. A well-thought-out design plan ensures the finished project is cohesive, durable, and aesthetically pleasing, making the outdoor space both inviting and functional.
+    </p>
+
+    <h2>Hardscaping Services for Functionality</h2>
+    <p>
+      Hardscaping is a crucial element of landscaping that involves building permanent structures like patios, decks, retaining walls, and pathways. In Toronto, where outdoor living is highly valued, these features create functional spaces for entertaining, dining, and relaxation. Retaining walls help manage slopes and prevent soil erosion, while patios and walkways add usability and accessibility. Skilled contractors carefully select materials—such as natural stone, concrete, or wood—that complement the surrounding greenery. By blending hardscaping with soft landscaping elements, they create balanced outdoor environments that are both practical and visually stunning.
+    </p>
+
+    <h2>Sustainable and Eco-Friendly Landscaping</h2>
+    <p>
+      Sustainability is a growing priority in modern landscaping. Contractors in Toronto are increasingly adopting eco-friendly practices, such as xeriscaping (low-water landscaping), rainwater harvesting systems, and the use of native plants that require minimal maintenance. These sustainable solutions reduce water consumption, lower maintenance costs, and promote biodiversity. Green roofs, pollinator gardens, and permeable pavements are also becoming popular choices for environmentally conscious property owners. By choosing sustainable landscaping, clients not only enhance the beauty of their property but also contribute positively to the local ecosystem.
+    </p>
+
+    <h2>Seasonal Maintenance Services</h2>
+    <p>
+      Landscaping is not a one-time project—it requires consistent maintenance to preserve its beauty and functionality. Professional contractors provide seasonal services such as spring cleanups, summer lawn care, fall leaf removal, and winter preparation. Regular maintenance ensures that plants remain healthy, lawns stay lush, and hardscape structures withstand seasonal wear and tear. In a city like Toronto, where winters can be harsh, having a team that understands seasonal challenges is invaluable. Ongoing maintenance protects the initial investment and keeps outdoor spaces looking their best year-round.
+    </p>
+
+    <h2>The Role of Technology in Landscaping</h2>
+    <p>
+      Modern landscaping services now leverage technology to deliver more efficient and precise results. Contractors use 3D design software to create realistic visualizations of proposed projects, allowing clients to see their outdoor space before construction begins. Advanced irrigation systems with smart controls ensure water efficiency, while energy-efficient LED lighting enhances outdoor spaces at night. Technology not only improves efficiency but also allows for greater creativity and innovation in landscape design, giving clients access to cutting-edge solutions for their properties.
+    </p>
+
+    <h2>Commercial Landscaping Benefits</h2>
+    <p>
+      For businesses, landscaping goes beyond aesthetics—it plays a significant role in branding and customer experience. A well-maintained exterior conveys professionalism and attention to detail, making clients more likely to trust the business. Outdoor seating areas, walkways, and gardens also enhance employee morale, offering comfortable spaces for breaks and relaxation. Additionally, proper landscaping can improve accessibility and ensure compliance with local regulations. Professional contractors understand the specific requirements of commercial properties and deliver solutions that enhance both form and function.
+    </p>
+
+    <h2>Residential Landscaping and Outdoor Living</h2>
+    <p>
+      Homeowners in Toronto are increasingly investing in outdoor living spaces that serve as extensions of their homes. Features like outdoor kitchens, fire pits, pergolas, and garden patios create opportunities for year-round enjoyment. Landscapers design these areas with comfort, privacy, and style in mind, turning backyards into personal retreats. Whether it’s creating a family-friendly yard for children to play in or designing a serene garden for relaxation, professional contractors transform residential properties into customized outdoor sanctuaries that enhance lifestyle and comfort.
+    </p>
+
+    <h2>Choosing the Right Landscaping Contractors</h2>
+    <p>
+      Selecting the right contractor is one of the most important decisions in any landscaping project. Clients should look for experienced professionals with a strong portfolio, positive customer reviews, and a reputation for reliability. Transparent communication, clear contracts, and detailed project timelines are also essential for ensuring a smooth process. Reputable contractors provide ongoing support and maintenance, offering long-term value rather than just one-time service. Choosing wisely ensures that the investment in landscaping delivers lasting beauty and functionality.
+    </p>
+
+    <h2>Conclusion</h2>
+    <p>
+      Landscaping is a powerful tool for enhancing the value, beauty, and usability of any property. In Toronto, professional contractors bring the expertise, creativity, and resources necessary to transform outdoor spaces into functional, sustainable, and visually stunning environments. From residential gardens to commercial landscapes, these services offer long-term benefits that extend beyond aesthetics. By investing in quality landscaping solutions, property owners create spaces that not only stand out but also provide comfort, safety, and long-term value throughout the year.
+    </p>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-tree"></i>
+                <h3>Landscaping Contractors</h3>
+                <p>Complete landscape design and installation services for residential and commercial properties.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-home"></i>
+                <h3>Deck Contractors</h3>
+                <p>Custom deck building with premium materials including Trex composite decking.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-leaf"></i>
+                <h3>Garden Design</h3>
+                <p>Beautiful, functional garden spaces tailored to your lifestyle and preferences.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-water"></i>
+                <h3>Outdoor Living Spaces</h3>
+                <p>Custom patios, pergolas, and outdoor kitchens to enhance your backyard.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-snowflake"></i>
+                <h3>Seasonal Maintenance</h3>
+                <p>Year-round care to keep your landscape looking its best in every season.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-award"></i>
+                <h3>TrexPro Platinum</h3>
+                <p>Authorized TrexPro Platinum Contractor for premium composite decking solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">Ready to transform your outdoor space? Contact us today for a free consultation and estimate.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> 905-392-7123</p>
+                <p><strong>Email:</strong> info@greensideupcontracting.com</p>
+                <p><strong>Address:</strong> 145 Wellington St W, Aurora, ON, Canada</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:9053927123" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d91835.67989390175!2d-79.43386508854981!3d44.00351667969433!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882ad15056412c43%3A0x7d9d58b0e621049d!2sGreen%20Side%20Up%20Contracting%20Inc!5e0!3m2!1sen!2s!4v1732934568882!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>Professional member of Landscape Ontario and authorized TrexPro Platinum Contractor with 25 years of experience.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Service Areas</h3>
+                    <p>Toronto</p>
+                    <p>Aurora</p>
+                    <p>York Region</p>
+                    <p>GTA</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>905-392-7123</p>
+                    <p>info@greensideupcontracting.com</p>
+                    <p>145 Wellington St W</p>
+                    <p>Aurora, ON</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Green Side Up Contracting Inc. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
